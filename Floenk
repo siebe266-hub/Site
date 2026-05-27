@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Woningontruiming Geldermalsen | Betuwe Ontruiming</title>
+
+  <meta name="description" content="Woningontruiming, grofvuil ophalen en spoedontruiming in Geldermalsen en de Betuwe. Snel, netjes en betrouwbaar." />
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <header class="hero">
+
+    <div class="container">
+
+      <h1>Woningontruiming & Grofvuil Ophalen</h1>
+
+      <p>Actief in Geldermalsen en de Betuwe. Snel, netjes en discreet ontruimen wij woningen, garages en bedrijfspanden.</p>
+
+      <div class="buttons">
+
+        <a href="tel:+31612345678" class="btn">Bel ons</a>
+
+        <a href="https://wa.me/31612345678" class="btn btn-green">WhatsApp</a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <section class="section">
+
+    <div class="container">
+
+      <h2>Over ons</h2>
+
+      <p>
+
+        Wij zijn een lokaal team gespecialiseerd in woningontruiming en het afvoeren van grofvuil.
+
+        Wij werken snel, zorgvuldig en zorgen dat alles netjes en bezemschoon wordt achtergelaten.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section alt">
+
+    <div class="container">
+
+      <h2>Diensten</h2>
+
+      <ul>
+
+        <li>Woningontruiming</li>
+
+        <li>Grofvuil ophalen</li>
+
+        <li>Garage en schuur leegmaken</li>
+
+        <li>Spoedontruiming</li>
+
+        <li>Bedrijfspanden ontruimen</li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+  <section class="section">
+
+    <div class="container">
+
+      <h2>Werkgebied</h2>
+
+      <p>Geldermalsen, Tiel, Culemborg, Zaltbommel en de hele Betuwe regio.</p>
+
+    </div>
+
+  </section>
+
+  <section class="section alt">
+
+    <div class="container">
+
+      <h2>Waarom kiezen voor ons?</h2>
+
+      <p>
+
+        ✔ Snel beschikbaar<br>
+
+        ✔ Netjes en discreet gewerkt<br>
+
+        ✔ Eerlijke prijzen<br>
+
+        ✔ Lokale service in de Betuwe
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="section">
+
+    <div class="container">
+
+      <h2>Contact</h2>
+
+      <p>Bel of WhatsApp ons direct voor een vrijblijvende offerte.</p>
+
+      <div class="buttons">
+
+        <a href="tel:+31612345678" class="btn">Bel direct</a>
+
+        <a href="https://wa.me/31612345678" class="btn btn-green">WhatsApp</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <p>© 2026 Betuwe Ontruiming - Geldermalsen</p>
+
+  </footer>
+
+</body>
+
+</html>
